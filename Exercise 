@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Charity</title>
+</head>
+<body>
+  <h1>Charity Drive</h1>
+  <p>Welcome to our charity page. Every small help makes a big difference.</p>
+
+  <h2>How You Can Help</h2>
+  <ul>
+    <li>Donate food, clothes, or school supplies</li>
+    <li>Volunteer your time for community events</li>
+    <li>Share this page with friends and family</li>
+  </ul>
+</body>
+</html>
